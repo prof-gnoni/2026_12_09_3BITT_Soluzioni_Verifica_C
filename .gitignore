@@ -1,0 +1,7 @@
+# File generati da CLion e dalla compilazione: non vanno su GitHub
+cmake-build-*/
+build/
+.idea/
+*.exe
+*.o
+.DS_Store
