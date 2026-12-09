@@ -65,8 +65,8 @@ int main(void) {
                     printf("Nessun acquisto. Arrivederci!\n");
                 } else {
                     if (totale >= 15) {
-                        printf("Sconto 10%% applicato!\n");   // %% stampa il simbolo %
-                        totale = totale * 0.9f;             // -10% = moltiplicare per 0,9
+                        printf("Sconto 10%% applicato!\n");     // %% stampa il simbolo %
+                        totale = totale * 0.9f;                 // -10% = moltiplicare per 0,9
                     }
                     printf("Prodotti: %d - Totale da pagare: %.2f euro\n", prodotti, totale);
                 }

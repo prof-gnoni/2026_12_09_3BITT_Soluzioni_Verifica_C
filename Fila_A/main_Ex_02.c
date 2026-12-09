@@ -23,7 +23,7 @@ int main(void) {
     int i;                  // contatore del ciclo
     int sottoZero = 0;      // CONTATORE: parte da 0
     float t;                // la temperatura appena letta (ha i decimali)
-    float somma = 0;        // ACCUMULATORE: parte da 0
+    float somma;            // ACCUMULATORE: parte da 0
     float media;
     // Massimo: si parte da un valore piu' basso di qualsiasi temperatura
     // possibile, cosi' la prima temperatura letta diventa subito il massimo.
@@ -45,8 +45,9 @@ int main(void) {
 
     // ---------- 2. Lettura delle temperature ----------
     // Il for si ripete esattamente n volte: i vale 1, 2, ..., n
-    for (i = 1; i <= n; i++) {
-        printf("Temperatura %d: ", i);
+    somma = 0;
+    for (i = 0; i < n; i++) {
+        printf("Temperatura %d: ", i+1);
         scanf("%f", &t);            // %f perche' t e' un float
 
         somma = somma + t;          // accumulo: aggiungo la nuova temperatura
@@ -83,7 +84,7 @@ int main(void) {
 /*
  *  Errori frequenti visti nella verifica
  *  - for (i = temp; ...) oppure condizioni come i == temp: il ciclo non
- *    parte o non si ferma. Lo schema giusto e': for (i = 1; i <= n; i++).
+ *    parte o non si ferma. Lo schema giusto e': for (i = 0; i < n; i++).
  *  - scanf fuori dal ciclo: si legge una sola temperatura.
  *  - somma non inizializzata a 0: la media esce con numeri casuali.
  *  - Media calcolata DENTRO il ciclo o PRIMA di leggere i valori.

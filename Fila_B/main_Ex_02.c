@@ -39,8 +39,8 @@ int main(void) {
     } while (giorni < 3 || giorni > 7);
 
     // ---------- 2. Lettura dei km: UN solo scanf dentro il ciclo ----------
-    for (i = 1; i <= giorni; i++) {
-        printf("Km percorsi il giorno %d: ", i);
+    for (i = 0; i < giorni; i++) {
+        printf("Km percorsi il giorno %d: ", i + 1);
         scanf("%f", &km);
 
         totale = totale + km;       // accumulo

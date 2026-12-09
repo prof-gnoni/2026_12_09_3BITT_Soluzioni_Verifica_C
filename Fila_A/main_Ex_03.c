@@ -40,6 +40,7 @@ int main(void) {
     //   - 2 * riga - 1 stelle  (1, 3, 5, 7, ... stelle)
     // e poi si va a capo.
     for (riga = 1; riga <= h; riga++) {
+        // STAMPO GLI SPAZI " "
         for (j = 1; j <= h - riga; j++) {
             printf(" ");
         }
